@@ -1,0 +1,4 @@
+FROM meditron:7b
+PARAMETER temperature 0.2
+PARAMETER top_p 0.9
+SYSTEM "hello"

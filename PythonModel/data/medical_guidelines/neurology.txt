@@ -1,0 +1,6 @@
+Neurology department handles:
+
+- headache
+- seizures
+- dizziness
+- nerve problems

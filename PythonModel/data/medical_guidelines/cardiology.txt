@@ -1,0 +1,6 @@
+Cardiology department handles:
+
+- chest pain
+- heart palpitations
+- breathlessness
+- cardiovascular problems

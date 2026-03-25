@@ -1,0 +1,5 @@
+[build]
+cmd = "uvicorn main:app"
+
+[env]
+python = "3.12"
